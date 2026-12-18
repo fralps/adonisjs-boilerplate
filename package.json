@@ -39,7 +39,7 @@
     "@adonisjs/auth": "^10.1.1",
     "@adonisjs/core": "^7.7.0",
     "@adonisjs/cors": "^3.0.0",
-    "@adonisjs/i18n": "^3.0.1",
+    "@adonisjs/i18n": "^3.0.2",
     "@adonisjs/lucid": "^22.4.2",
     "@adonisjs/mail": "^10.4.0",
     "@adonisjs/session": "^8.4.0",
