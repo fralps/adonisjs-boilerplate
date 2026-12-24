@@ -61,7 +61,7 @@
     "@poppinss/ts-exec": "^1.5.2",
     "@types/luxon": "^3.7.6",
     "@types/node": "^26.6.12",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
     "pino-pretty": "^13.2.0",
     "typescript": "^6.0.3",
