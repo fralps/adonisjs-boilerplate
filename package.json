@@ -44,7 +44,7 @@
     "@adonisjs/mail": "^10.4.0",
     "@adonisjs/session": "^8.4.0",
     "@vinejs/vine": "^4.4.0",
-    "edge.js": "^6.5.1",
+    "edge.js": "^6.5.3",
     "luxon": "^3.7.2",
     "mjml": "^5.4.1",
     "pg": "^8.23.1",
